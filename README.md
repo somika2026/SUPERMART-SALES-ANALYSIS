@@ -40,4 +40,35 @@ Overall Profit Margin = 25%
 ## 5. Dashboard preview
 <img width="980" height="662" alt="Screenshot 2026-11-29 024313" src="https://github.com/user-attachments/assets/ac90508f-6de7-443d-b0bf-c92d76d63cdf" />
 
+## 6. Key findings
+
+1.Category contribution: Eggs, Meat & Fish generated the highest sales of ₹22.67 lakh, contributing approximately 15.16% of total sales. However, sales contribution across categories is relatively balanced.
+2.Regional profitability: The West region generated the highest profit of approximately ₹11.92 lakh, contributing 31.81% of total profit. The East region ranked second with 28.67%.
+3.Sales growth: Annual sales increased from ₹29.76 lakh in 2015 to ₹49.78 lakh in 2018, representing approximately 67.28% growth over the period.
+
+## 7. Recommendations
+
+1.Strengthen regional performance: Study the sales and operational practices in the West region and identify practices that may be useful in improving profitability in other regions.
+2.Review category performance: Continue monitoring sales and profit across all categories. Since sales are relatively balanced, business decisions should consider profitability as well as revenue instead of focusing only on the highest-selling category.
+3.Monitor discount performance: Compare profit across discount levels before changing discount strategies. The current analysis does not show a meaningful linear relationship between discount and average profit, so discount decisions should be supported by further analysis.
+
+## 8. How to use the dashboard
+
+The workbook contains four interactive dashboards with slicers to filter the analysis:
+
+Dashboard 1 – Overall Business Performance: Year, Region, and Category.
+Dashboard 2 – Category and Product Performance: Year, Category, and Sub-Category.
+Dashboard 3 – Discount and Profit Performance: Year, Region, and Category.
+Dashboard 4 – State and City Performance: Year, Region, and State.
+
+Select or clear slicer options to explore the data from different perspectives. The connected PivotTables and charts update according to the selected filters.
+
+## 9. Limitations
+
+1.The dataset covers only Tamil Nadu and does not provide a nationwide view.
+2.Return rate and cancellation analysis could not be performed because order-status information is not available.
+3.The discount and profit analysis identifies patterns in the available data; it does not establish that discounts directly cause changes in profit.
+
+
+
 
