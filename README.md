@@ -38,7 +38,12 @@ Profit Margin %: (Total Profit / Total Sales) × 100.
 Overall Profit Margin = 25%
 
 ## 5. Dashboard preview
+
+<img width="982" height="656" alt="image" src="https://github.com/user-attachments/assets/fd3c84a1-02c9-4d9c-b045-7345ef60d464" />
+<img width="1150" height="637" alt="image" src="https://github.com/user-attachments/assets/88fe548e-b717-4810-b399-88258b485f86" />
 <img width="980" height="662" alt="Screenshot 2026-11-29 024313" src="https://github.com/user-attachments/assets/ac90508f-6de7-443d-b0bf-c92d76d63cdf" />
+<img width="1097" height="656" alt="image" src="https://github.com/user-attachments/assets/bf0ae8c7-4805-4aa1-bf12-ee3859a99534" />
+
 
 ## 6. Key findings
 
